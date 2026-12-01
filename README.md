@@ -67,3 +67,7 @@ Read the [SimplePost privacy policy](https://app.simplepost.social/privacy). For
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Connect with Kiro
+
+[Add SimplePost to Kiro](https://kiro.dev/launch/mcp/add?name=simplepost&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.simplepost.social%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D), then sign in to authorize access.
