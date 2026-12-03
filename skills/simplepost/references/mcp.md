@@ -102,7 +102,7 @@ Drafts are saved even when `validation.isValid` is false. Report that the draft 
 
 An immediate publish can take minutes. If a call times out or its result is uncertain, retry only with the same idempotency key and unchanged content. Never retry with a new key, because that can create a duplicate post.
 
-SimplePost MCP does not expose social-network engagement analytics. `inspect_posts` reports SimplePost content and delivery state, not reach, impressions, clicks, or engagement.
+`inspect_posts` provides cached engagement totals when available. Use `get_analytics_summary`, `list_post_analytics`, `get_post_analytics`, or `get_account_analytics` for current metrics across supported accounts. Report the availability and permissions returned by the tool. A missing metric is unreported.
 
 ## TikTok privacy
 

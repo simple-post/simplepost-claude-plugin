@@ -1,9 +1,9 @@
 ---
 name: post-review
-description: Gates every SimplePost publish or schedule write. Use for create post, publish, schedule, post now, or post-review.
+description: Reviews a proposed SimplePost publish or schedule action and asks for confirmation before calling the tool.
 ---
 
-This is the mandatory write gate for every new post.
+When using this skill, review the exact proposed post in Claude and obtain confirmation before calling the publishing tool.
 
 1. Confirm the target accounts using real IDs from `list_accounts`; call it now if the current conversation does not contain a fresh result. Stop if an account is missing or ambiguous.
 2. If media is involved, pass a user-supplied public URL directly in `media`. Use `upload_media` only for a file attached in this conversation, since it requires a chat-provided file reference and cannot read a local path, and carry its returned `filename` and `size` into `media` so platform file-size checks apply. If media is required and neither is available, stop and ask for a public URL. Attach each item only to the variants that need it.

@@ -38,7 +38,7 @@ The existing Claude-specific workflow skills remain available:
 - `/simplepost:setup` — verify OAuth and connected social accounts.
 - `/simplepost:platform-craft` — apply platform-native copy judgment for X, Threads, Instagram, Facebook, Telegram, YouTube, and Bluesky.
 - `/simplepost:repurpose [idea]` — turn one idea into variants for connected platforms without publishing.
-- `/simplepost:post-review` — preview the exact payload and require explicit approval before a write.
+- `/simplepost:post-review` — preview the proposed payload and ask the user to confirm it.
 - `/simplepost:week-plan [brief]` — build a conflict-aware weekly content plan and route the batch through review.
 - `/simplepost:schedule-tidy` — audit scheduled content for cadence, gaps, repeated angles, and stale references.
 
@@ -52,17 +52,19 @@ The remote MCP endpoint is [`https://app.simplepost.social/mcp`](https://app.sim
 
 ## Limits
 
-Use the platform-specific connection link returned by SimplePost to add a social destination in the browser. Disconnection and reauthorization remain in the SimplePost web app. The plugin cannot edit or delete an already-published post; use the destination platform itself. It does not provide social-network engagement analytics.
+Use the platform-specific connection link returned by SimplePost to add a social destination in the browser. Disconnection and reauthorization remain in the SimplePost web app. The plugin cannot edit or delete an already-published post; use the destination platform itself. The connector also reads post and account analytics where the connected platform and granted permissions support them.
 
 ## Publishing permissions and media privacy
 
-Before a write, establish the exact user-authorized action, accounts, content, media, timing, and audience. A draft or preview request does not authorize publishing. When intent or required details are unclear, show the proposed action and ask. Publishing sends the selected content and media to SimplePost and the destination social platforms.
+A Claude connection with the `posts:write` OAuth scope can publish immediately or schedule a post in a single tool call. It can also save, edit, or discard SimplePost drafts and future scheduled posts. The server checks the OAuth scope and validates the input. The skills ask Claude to establish the exact authorized action, accounts, content, media, timing, and audience in the conversation. The optional `/simplepost:post-review` skill asks for a separate confirmation in Claude before calling the publishing tool.
 
 Uploaded or imported media is internet-accessible to anyone with its URL, even when attached to a draft. Warn the user and obtain approval before exposing private, sensitive, or embargoed assets. Media previews and validation can import media; use text-only inputs for a non-writing smoke test. TikTok defaults to public when privacy is omitted: surface the selected audience and ask when public visibility has not been authorized.
 
 ## Privacy and support
 
-Read the [SimplePost privacy policy](https://app.simplepost.social/privacy). For support, email [support@simplepost.social](mailto:support@simplepost.social).
+Claude sends post text, media or media URLs, selected account IDs, posting mode, and scheduling details to SimplePost as needed for each tool call. SimplePost returns account metadata, post content, previews, results, and available analytics to the authorized Claude client. At publication, SimplePost sends the selected content and media to the chosen social platforms. Drafts, scheduled posts, and imported media can be stored by SimplePost. For designated review and demo accounts, SimplePost may keep tool requests and results for diagnostics and send them to a private operator channel, as described in the privacy policy.
+
+Read the [SimplePost privacy policy](https://app.simplepost.social/privacy) for data handling and retention. For support, email [support@simplepost.social](mailto:support@simplepost.social).
 
 ## License
 
