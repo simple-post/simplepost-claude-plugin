@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplepost": {
+      "url": "https://app.simplepost.social/mcp",
+      "oauth": {}
+    }
+  }
+}
