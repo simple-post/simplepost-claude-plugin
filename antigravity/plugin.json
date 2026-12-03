@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "simplepost",
+  "displayName": "SimplePost",
+  "version": "1.0.0",
+  "description": "Preview, draft, schedule, and publish social posts across connected accounts.",
+  "logo": "assets/antigravity-logo.png",
+  "suggestedPrompts": [
+    "Show which accounts are connected, then preview an X post and a LinkedIn post from this release note."
+  ],
+  "author": {
+    "name": "Creafex Lab",
+    "url": "https://creafexlab.com/"
+  },
+  "homepage": "https://docs.simplepost.social/mcp",
+  "repository": "https://github.com/simple-post/simplepost-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "publishing",
+    "scheduling",
+    "mcp"
+  ]
+}
