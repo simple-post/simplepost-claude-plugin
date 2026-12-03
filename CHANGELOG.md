@@ -2,6 +2,10 @@
 
 All notable changes to this plugin are documented here.
 
+## 0.3.3 - 2026-12-03
+
+- Move MCP Registry publishing and its manifest to `simple-post/core`.
+
 ## 0.3.0 - 2026-09-20
 
 - Add the flagship `simplepost` Agent Skill from `simple-post/core` at source commit `2839eca`.
