@@ -2,6 +2,10 @@
 
 All notable changes to this plugin are documented here.
 
+## 0.3.6 - 2026-12-03
+
+- Clarify OAuth publishing permissions, data handling, and analytics availability in the directory listing.
+
 ## 0.3.5 - 2026-12-03
 
 - Remove the optional bundled PNG from the Claude directory package.
