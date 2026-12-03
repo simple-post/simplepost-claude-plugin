@@ -2,6 +2,10 @@
 
 All notable changes to this plugin are documented here.
 
+## 0.3.4 - 2026-12-03
+
+- Place the logo in the directory’s standard icon location and remove embedded image metadata.
+
 ## 0.3.3 - 2026-12-03
 
 - Move MCP Registry publishing and its manifest to `simple-post/core`.
