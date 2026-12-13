@@ -1,7 +1,7 @@
 {
   "name": "simplepost",
   "displayName": "SimplePost",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "description": "Publish, schedule, draft, preview, inspect, and manage social posts through SimplePost.",
   "author": {
     "name": "Creafexlab",
@@ -11,5 +11,11 @@
   "privacyPolicyUrl": "https://simplepost.social/privacy",
   "repository": "https://github.com/simple-post/simplepost-claude-plugin",
   "license": "MIT",
-  "keywords": ["social-media", "publishing", "scheduling", "mcp", "content"]
+  "keywords": [
+    "social-media",
+    "publishing",
+    "scheduling",
+    "mcp",
+    "content"
+  ]
 }
