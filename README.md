@@ -1,5 +1,7 @@
 # SimplePost Claude Plugin
 
+Google requires SimplePost to keep YouTube in the signed-in web app. The MCP server, hosted API, CLI and external AI connectors cannot prepare, schedule or publish YouTube videos or access YouTube data. For a mixed request, MCP skips YouTube and continues with the other destinations. Add YouTube yourself before the post goes live. [Add YouTube to a scheduled post](https://docs.simplepost.social/youtube-web-app).
+
 SimplePost helps Claude publish, schedule, draft, preview, inspect, and manage social posts across connected accounts. The plugin combines the SimplePost remote MCP connector with the flagship SimplePost skill from [`simple-post/core`](https://github.com/simple-post/core), plus focused copywriting and planning workflows for Claude Code and Cowork.
 
 ## Prerequisites
@@ -36,7 +38,7 @@ The flagship skill matches [core at `924e4f3`](https://github.com/simple-post/co
 The existing Claude-specific workflow skills remain available:
 
 - `/simplepost:setup` — verify OAuth and connected social accounts.
-- `/simplepost:platform-craft` — apply platform-native copy judgment for X, Threads, Instagram, Facebook, Telegram, YouTube, and Bluesky.
+- `/simplepost:platform-craft` — apply platform-native copy judgment for X, Threads, Instagram, Facebook, Telegram, and Bluesky.
 - `/simplepost:repurpose [idea]` — turn one idea into variants for connected platforms without publishing.
 - `/simplepost:post-review` — preview the proposed payload and ask the user to confirm it.
 - `/simplepost:week-plan [brief]` — build a conflict-aware weekly content plan and route the batch through review.
